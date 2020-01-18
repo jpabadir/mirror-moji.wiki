@@ -5,4 +5,4 @@ The analysis engine will consist of an API to take an image and detect facial ex
 * https://www.npmjs.com/package/opencv
 
 **Gesture Recognition:**
-* insert here
+* https://www.npmjs.com/package/opencv
