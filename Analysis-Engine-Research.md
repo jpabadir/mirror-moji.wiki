@@ -1,7 +1,7 @@
 The analysis engine will consist of an API to take an image and detect facial expressions and/or hand gestures in that image. This should ideally function with JavaScript.
 
-Expression Recognition:
-https://www.npmjs.com/package/face-api.js
+**Expression Recognition:**
+* https://www.npmjs.com/package/face-api.js
 
-Gesture Recognition:
-https://www.npmjs.com/package/face-api.js
+**Gesture Recognition:**
+* insert here
