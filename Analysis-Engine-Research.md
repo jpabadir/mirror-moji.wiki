@@ -6,3 +6,4 @@ The analysis engine will consist of an API to take an image and detect facial ex
 
 **Gesture Recognition:**
 * https://www.npmjs.com/package/opencv
+* https://github.com/akshaybahadur21/Emojinator
