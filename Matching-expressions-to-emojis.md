@@ -17,12 +17,14 @@ For each emoji in the list of supported emojis:
 
 Example:
 I take an image of myself smiling. The API returns the following emotion values:
+```
 Happy: 0.95
 Surprised: 0.10
 Angry: 0.00
 Sad: 0.00
 Disgusted: 0.00
 Afraid: 0.05
+```
 
 We have a list of supported emojis. Some examples might be:
 
@@ -50,4 +52,4 @@ Sad: 0.00
 Disgusted: 0.10
 Afraid: 0.20
 
-We should also explore other ways of mapping facial expressions to emojis.
+For each emoji, I compare the emotion coefficients and calculate a total similarity value for that emoji.
