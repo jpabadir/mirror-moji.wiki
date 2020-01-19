@@ -2,6 +2,7 @@ The analysis engine will consist of an API to take an image and detect facial ex
 
 **Expression Recognition:**
 * https://www.npmjs.com/package/face-api.js
+  * https://medium.com/@andreas.schallwig/do-not-laugh-a-simple-ai-powered-game-3e22ad0f8166
 * https://www.npmjs.com/package/opencv
 * https://distillery.com/blog/facial-recognition-personalized-emojis/
 
